@@ -1,0 +1,46 @@
+.navbar{
+    display:flex;
+    gap: 50px;
+}
+
+.note-title{
+    display: flex;
+    gap: 80px;
+    margin-top: 10px;
+    justify-content: left;
+    width: 100%;
+}
+
+#input-field{
+    border-radius: 5px;
+    border: 2px solid black ;
+    padding:10px;
+    width: 400px;
+}
+
+#text-area{
+    margin-top: 20px;
+    height: 600px;
+    width: 800px;
+    border-radius: 10px;
+    padding: 1rem;
+    border: 2px solid black;
+}
+
+.create-note{
+    max-width: 800px;
+    margin: 0 auto;
+    align-items: center;
+}
+
+#create-button{
+    width: 150px;
+    border-radius: 5px;
+    background-color: #7c3aed;
+    color: white;
+    border: none;
+}
+
+#create-button:hover{
+    background-color: #6d28d9;
+}

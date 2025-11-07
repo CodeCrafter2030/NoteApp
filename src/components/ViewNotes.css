@@ -1,0 +1,38 @@
+.note-details {
+  /* background-color: #0f0f0f; */
+  min-height: 100vh;
+  padding: 40px;
+  color: white;
+  font-family: "Poppins", sans-serif;
+}
+
+.back-btn {
+  text-decoration: none;
+  color: #ffcd3c;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.note-box {
+  /* background-color: #1c1c1c; */
+  margin-top: 30px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  border: 1px solid black ;
+}
+
+.detail-title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: black;
+  margin-bottom: 20px;
+}
+
+.detail-content {
+  font-size: 1.1rem;
+  color: rgb(15, 14, 14);
+  line-height: 1.6;
+  white-space: pre-wrap; /* preserve line breaks */
+}

@@ -1,0 +1,91 @@
+.all-notes-page {
+  padding: 10px;
+  border-radius: 10px;
+  min-height: 100vh;
+  max-width: 1250px;
+  margin:auto 150px;
+  align-items: center;
+  /* background-color: #0f0f0f; */
+  color: black;
+  font-family: "Poppins", sans-serif;
+}
+
+.page-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+.empty-message {
+  text-align: center;
+  color: #aaa;
+  font-size: 1.2rem;
+  margin-top: 60px;
+}
+
+.notes-grid {
+  display: grid;
+  grid-template-columns: repeat( minmax(250px, 1fr));
+  gap: 20px;
+  padding: 10px;
+  /* width: 800px; */
+  /* justify-content: center; */
+  align-self: center;
+}
+
+.note-card {
+  background-color: white;      /*Dark card background*/
+  border-radius: 16px;             /* Rounded corners */
+  padding: 10px;
+  height: 150px;                   /* Fixed height */
+  display: flex;
+  flex-direction: column;
+  /*justify-content: space-around;   Space between title, preview, button */
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  overflow: hidden;
+  border: 1px solid black ;
+}
+
+.card-header{
+  display: flex;
+  justify-content: space-between;
+}
+
+.card-buttons{
+  display: flex;
+  gap: 2rem;
+  padding: 10px;
+}
+
+
+.note-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(255, 255, 255, 0.1);
+}
+
+.note-title {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: black;
+  font: bold;
+  margin-bottom: 10px;
+  padding-left: 1rem;
+}
+
+.note-content {
+  color: rgb(36, 35, 35);
+  font-size: 0.95rem;
+  line-height: 1.4;               /* spacing between lines */
+  display: -webkit-box;           /* necessary for line clamping */
+  -webkit-line-clamp: 3;          /* number of lines you want to show */
+  -webkit-box-orient: vertical;   /* vertical orientation for the box */
+  overflow: hidden;               /* hide overflow */
+  text-overflow: ellipsis; 
+  line-clamp: 1;       /* add ... at the end if truncated */
+  text-align: left;
+  margin-top: 3px;
+  padding-left: 1rem;
+}
